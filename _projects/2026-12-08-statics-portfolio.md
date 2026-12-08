@@ -11,7 +11,6 @@ image: /assets/images/Screenshot.png
 imagealt: Overview and structural elevation of the 12-meter pedestrian truss bridge design
 ---
 
-![Full overview of the 12-meter pedestrian truss bridge design]({{ '/assets/images/Screenshot.png' | relative_url }})
 
 ## Bridge Criteria & Design Constraints
 To begin the design process, I established the required geometric, loading, and safety constraints for the pedestrian bridge, including the 12 m span, 2.0 m width, height bounds, total vertical pedestrian load, minimum factor of safety of 2.0, and maximum allowable midspan deflection of 25 mm.
