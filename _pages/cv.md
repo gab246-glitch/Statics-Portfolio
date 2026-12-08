@@ -11,47 +11,41 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I am a current sophomore studying mechanical engineering. I am looking for hands-on experience solving real world problems.
 
 ---
 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** CAD  
+- **Programming:** Python  
+- **Tools:** 3D Printing  
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Project Pulse**:  
+  *Designed and launched an educational STEM website featuring hands-on, at-home engineering projects to teach foundational engineering concepts to kids.*  
+
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **KEP Engineering, Intern**  
+  September, 2024 to December, 2024  
+  - Worked in a real-world engineering environment developing and testing AI-integrated HVAC systems.
 
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Member of Cornell Angler’s Society
 
 ---
 
