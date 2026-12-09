@@ -13,19 +13,19 @@ imagealt: Overview and structural elevation of the 12-meter pedestrian truss bri
 
 
 ## Bridge Criteria & Design Constraints
-To begin our design process, we must take in all necessary design requirements, including geometric limitations, loading factors, minimum factor of safety, allowable deflection amount, conditions, and allowable structural configurations. 
+To begin the design process, I must take in all necessary design requirements, including geometric limitations, loading factors, minimum factor of safety, allowable deflection amount, conditions, and allowable structural configurations. 
 
 ![Bridge design criteria and specifications]({{ '/assets/images/criteria-final.png' | relative_url }})
 
 ## Initial Load Analysis (Without Self-Weight)
-Before selecting our final dimensions, I analyzed static equilibrium to determine the forces throughout the bridge structure before applying self weight.  
+Before selecting the final dimensions, I analyzed static equilibrium to determine the forces throughout the bridge structure before applying self weight.  
 
 ![Initial load analysis calculations part 1]({{ '/assets/images/Load-analysis-1.png' | relative_url }})
 
 ![Initial load analysis calculations part 2]({{ '/assets/images/Load-analysis-2.png' | relative_url }})
 
 ## Material Selection & Cross-Section Sizing
-To minimize overall mass while maintaining our factor of safety, I selected **6061-T6 Aluminum Alloy** with hollow circular cross sections and tested various diameters and wall thickness to satisfy all criteria.
+To minimize overall mass while maintaining the factor of safety, I selected **6061-T6 Aluminum Alloy** with hollow circular cross sections and tested various diameters and wall thickness to satisfy all criteria.
 
 ![Aluminum 6061-T6 material properties and cross-section dimensions]({{ '/assets/images/Cross-section.png' | relative_url }})
 
@@ -40,22 +40,22 @@ Including the live loads and the structural self-weight, I constructed the final
 ![Global free-body diagram showing applied loads and support reactions]({{ '/assets/images/FBD.png' | relative_url }})
 
 ## Final Force Analysis (Method of Joints)
-With the completed loads and support reactions, I carried out the final method of joint force analysis to find the exact tension and compression forces within each member of the bridge. 
+With the completed loads and support reactions, I carried out the final method of joints force analysis to find the exact tension and compression forces within each member of the bridge. 
 
 ![Final member force calculations using method of joints]({{ '/assets/images/Forces.png' | relative_url }})
 
 ## Verification via Method of Sections
-To double check our method of joint process, I cut a section through our bridge and then took the moment about joint E to solve for key force members and confirm our previous results were correct. Then, relied on symmetry to determine the mirrored forces on the other side of the bridge. 
+To double check the method of joints process, I cut a section through the bridge and then took the moment about joint E to solve for key force members and confirm the previous results were correct. Then, I relied on symmetry to determine the mirrored forces on the other side of the bridge. 
 
 ![Method of sections verification calculations]({{ '/assets/images/method-sections.png' | relative_url }})
 
 ## Stress, Buckling & Truss Deflection Checks
-We checked the governing tension and compression members against axial yielding, and asssessed that the critcal compression member was evaluated for Euler column buckling to show that the minimum factor of safety of 2.0 was enforced across the entire structure. 
+I checked the governing tension and compression members against axial yielding, and asssessed that the critcal compression member was evaluated for Euler column buckling to show that the minimum factor of safety of 2.0 was enforced across the entire structure. 
 
 ![Axial stress, buckling, and virtual work deflection calculations]({{ '/assets/images/buckling.png' | relative_url }})
 
 ## Member Summary, Deflection & Structural Weight Totals
-To evaluate the entire bridge structure as a whole, I put all of our calculations of internal forces, axial stresses, virtual unit loads, and individual factors of safety into one table to help with summing the contributions to obtain the total midspan deflection and then calculate the total structural weight. Applying the virtual work method ensured that the maximum midspan vertical deflection remained below the 25mm limit. 
+To evaluate the entire bridge structure as a whole, I put all of our calculations of internal forces, axial stresses, virtual unit loads, and individual factors of safety into one table to help with summing the contributions to obtain the total midspan deflection and then calculate the total structural weight. Then, applying the virtual work method ensured that the maximum midspan vertical deflection remained below the 25mm limit. 
 
 ![Member forces, stress, factor of safety, and deflection summary chart]({{ '/assets/images/comparison.png' | relative_url }})
 
@@ -67,7 +67,7 @@ My initial design iteration used structural steel, which ended up passing all cr
 ![Comparison of design iterations from steel to Aluminum 6061-T6]({{ '/assets/images/final.png' | relative_url }})
 
 ## Final Bridge Design
-The final optimized structure is a 15 member warren truss made out of 6061-T6 Aluminum Alloy hollow circular tubes to satisfy all criteria.
+The final optimized structure is a 15 member warren truss made out of 6061-T6 Aluminum Alloy with a hollow circular cross-section to satisfy all criteria.
 
 ![Final engineered pedestrian bridge truss design]({{ '/assets/images/final-design.png' | relative_url }})
 
