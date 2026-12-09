@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Pedestrian Bridge Truss Design & Structural Analysis
-description: Full statics and mechanics of materials design of a 12-meter Aluminum 6061-T6 pedestrian truss bridge.
+description: Full statics and mechanics of materials design of a 12-meter 6061-T6 Aluminum Alloy pedestrian truss bridge.
 technologies:
   - Statics & Truss Analysis
   - Mechanics of Materials
@@ -25,7 +25,7 @@ Before selecting our final dimensions, I analyzed static equilibrium to determin
 ![Initial load analysis calculations part 2]({{ '/assets/images/Load-analysis-2.png' | relative_url }})
 
 ## Material Selection & Cross-Section Sizing
-To minimize overall mass while maintaining our factor of safety, I selected **Aluminum 6061-T6** with hollow circular cross sections and tested various diameters and wall thickness to satisfy all criteria.
+To minimize overall mass while maintaining our factor of safety, I selected **6061-T6 Aluminum Alloy** with hollow circular cross sections and tested various diameters and wall thickness to satisfy all criteria.
 
 ![Aluminum 6061-T6 material properties and cross-section dimensions]({{ '/assets/images/Cross-section.png' | relative_url }})
 
@@ -62,12 +62,12 @@ To evaluate the entire bridge structure as a whole, I put all of our calculation
 ![Total structural weight and system summary table]({{ '/assets/images/weight.png' | relative_url }})
 
 ## Design Iterations Comparison
-My initial design iteration used structural steel, which ended up passing all criteria, but added an excess of unnecessary weight. Switching to a lighter material like Aluminum 6061-T6 offered much less weight but still passed the needed factor of safety after refining the hollow circular tube cross-sections. 
+My initial design iteration used structural steel, which ended up passing all criteria, but added an excess of unnecessary weight. Switching to a lighter material like 6061-T6 Aluminum Alloy offered much less weight but still passed the needed factor of safety after refining the hollow circular tube cross-sections. 
 
 ![Comparison of design iterations from steel to Aluminum 6061-T6]({{ '/assets/images/final.png' | relative_url }})
 
 ## Final Bridge Design
-The final optimized structure is a 15 member warren truss made out of Aluminum 6061-T6 hollow circular tubes to satisfy all criteria.
+The final optimized structure is a 15 member warren truss made out of 6061-T6 Aluminum Alloy hollow circular tubes to satisfy all criteria.
 
 ![Final engineered pedestrian bridge truss design]({{ '/assets/images/final-design.png' | relative_url }})
 
