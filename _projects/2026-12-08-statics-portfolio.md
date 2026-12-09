@@ -78,5 +78,5 @@ The final optimized structure is a 15 member Warren Truss made out of 6061-T6 Al
 2. Leave spare room at the roller support for thermal expansion/compression:
    Aluminum commonly expands at higher temperatures and compresses at lower temperatures, so offering a smooth plate for movement at the roller support would allow the bridge to expand and contract without adding additional stress.
 3. Additional lateral stability:
-   While I checked vertical loads on our bridge, I also needed to account for horizontal loads such as wind. Additional wind bracing between the trusses would provide extra support to prevent the bridge from twisting or swaying sideways. 
+   While I checked the vertical loads of the bridge, I also needed to account for horizontal loads such as wind. Additional wind bracing between the trusses would provide extra support to prevent the bridge from twisting or swaying sideways. 
 
