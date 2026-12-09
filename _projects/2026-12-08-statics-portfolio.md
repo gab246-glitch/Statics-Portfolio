@@ -50,12 +50,12 @@ To double check the method of joints process, I cut a section through the bridge
 ![Method of sections verification calculations]({{ '/assets/images/method-sections.png' | relative_url }})
 
 ## Stress, Buckling & Truss Deflection Checks
-I checked the governing tension and compression members against axial yielding, and asssessed that the critcal compression member was evaluated for Euler column buckling to show that the minimum factor of safety of 2.0 was enforced across the entire structure. 
+I checked the governing tension and compression members against axial yielding, and assessed that the critical compression member was evaluated for Euler column buckling to show that the minimum factor of safety of 2.0 was enforced across the entire structure. 
 
 ![Axial stress, buckling, and virtual work deflection calculations]({{ '/assets/images/buckling.png' | relative_url }})
 
 ## Member Summary, Deflection & Structural Weight Totals
-To evaluate the entire bridge structure as a whole, I put all of our calculations of internal forces, axial stresses, virtual unit loads, and individual factors of safety into one table to help with summing the contributions to obtain the total midspan deflection and then calculate the total structural weight. Then, applying the virtual work method ensured that the maximum midspan vertical deflection remained below the 25mm limit. 
+To evaluate the entire bridge structure as a whole, I put all of my calculations of internal forces, axial stresses, virtual unit loads, and individual factors of safety into one table to help with summing the contributions to obtain the total midspan deflection and then calculate the total structural weight. Then, applying the virtual work method ensured that the maximum midspan vertical deflection remained below the 25mm limit. 
 
 ![Member forces, stress, factor of safety, and deflection summary chart]({{ '/assets/images/comparison.png' | relative_url }})
 
@@ -67,7 +67,7 @@ My initial design iteration used structural steel, which ended up passing all cr
 ![Comparison of design iterations from steel to Aluminum 6061-T6]({{ '/assets/images/final.png' | relative_url }})
 
 ## Final Bridge Design
-The final optimized structure is a 15 member warren truss made out of 6061-T6 Aluminum Alloy with a hollow circular cross-section to satisfy all criteria.
+The final optimized structure is a 15 member Warren Truss made out of 6061-T6 Aluminum Alloy with a hollow circular cross-section to satisfy all criteria.
 
 ![Final engineered pedestrian bridge truss design]({{ '/assets/images/final-design.png' | relative_url }})
 
@@ -78,5 +78,5 @@ The final optimized structure is a 15 member warren truss made out of 6061-T6 Al
 2. Leave spare room at the roller support for thermal expansion/compression:
    Aluminum commonly expands at higher temperatures and compresses at lower temperatures, so offering a smooth plate for movement at the roller support would allow the bridge to expand and contract without adding additional stress.
 3. Additional lateral stability:
-   While we checked vertical loads on our bridge, we also needed to account for horizontal loads such as wind. Additional wind bracing between the trusses would provide extra support to prevent the bridge from twisting or swaying sideways. 
+   While I checked vertical loads on our bridge, I also needed to account for horizontal loads such as wind. Additional wind bracing between the trusses would provide extra support to prevent the bridge from twisting or swaying sideways. 
 
