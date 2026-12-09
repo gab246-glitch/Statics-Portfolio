@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Pedestrian Bridge Truss Design & Structural Analysis
-description: Full statics and mechanics of materials design of a 12-meter Aluminum 6061-T6 Pratt pedestrian truss bridge.
+description: Full statics and mechanics of materials design of a 12-meter Aluminum 6061-T6 pedestrian truss bridge.
 technologies:
   - Statics & Truss Analysis
   - Mechanics of Materials
